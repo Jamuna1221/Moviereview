@@ -1,0 +1,302 @@
+.reviews-page-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  min-height: calc(100vh - 200px);
+}
+
+.reviews-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.reviews-header h1 {
+  font-size: 42px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.reviews-subtitle {
+  color: #666;
+  font-size: 18px;
+}
+
+.loading {
+  text-align: center;
+  font-size: 24px;
+  padding: 100px 20px;
+  color: #666;
+}
+
+.no-reviews-yet {
+  text-align: center;
+  padding: 80px 20px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.no-reviews-yet h2 {
+  font-size: 32px;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.no-reviews-yet p {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.browse-movies-btn {
+  padding: 15px 35px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 30px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.browse-movies-btn:hover {
+  transform: translateY(-2px);
+}
+
+.my-reviews-list {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.my-review-card {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.my-review-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.review-movie-info {
+  margin-bottom: 20px;
+  border-bottom: 2px solid #f0f0f0;
+  padding-bottom: 15px;
+}
+
+.review-movie-title {
+  font-size: 24px;
+  color: #333;
+  margin: 0 0 8px 0;
+}
+
+.review-date {
+  color: #999;
+  font-size: 14px;
+  margin: 0;
+}
+
+.review-content {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.review-rating-display {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 24px;
+}
+
+.review-rating-display .star {
+  color: #ddd;
+}
+
+.review-rating-display .star.filled {
+  color: #FFD700;
+}
+
+.rating-number {
+  font-size: 18px;
+  font-weight: 600;
+  color: #667eea;
+  margin-left: 5px;
+}
+
+.review-text {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #555;
+  margin: 0;
+}
+
+.review-actions {
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.edit-btn,
+.delete-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.edit-btn {
+  background: #4CAF50;
+  color: white;
+}
+
+.edit-btn:hover {
+  transform: translateY(-2px);
+  background: #45a049;
+}
+
+.delete-btn {
+  background: #f44336;
+  color: white;
+}
+
+.delete-btn:hover {
+  transform: translateY(-2px);
+  background: #d32f2f;
+}
+
+/* Edit Form Styles */
+.edit-review-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+  background: #f9f9f9;
+  border-radius: 10px;
+}
+
+.edit-rating label,
+.edit-text label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #555;
+}
+
+.star-rating-edit {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 32px;
+}
+
+.star-rating-edit .star {
+  color: #ddd;
+  cursor: pointer;
+  transition: color 0.2s, transform 0.2s;
+}
+
+.star-rating-edit .star.filled {
+  color: #FFD700;
+}
+
+.star-rating-edit .star:hover {
+  transform: scale(1.1);
+}
+
+.rating-value {
+  font-size: 16px;
+  margin-left: 10px;
+  color: #666;
+}
+
+.edit-text textarea {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+  font-family: inherit;
+  resize: vertical;
+  transition: border-color 0.3s;
+}
+
+.edit-text textarea:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.character-count {
+  text-align: right;
+  font-size: 12px;
+  color: #999;
+  margin-top: 5px;
+}
+
+.edit-actions {
+  display: flex;
+  gap: 15px;
+}
+
+.save-btn,
+.cancel-btn {
+  padding: 12px 30px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.save-btn {
+  background: #4CAF50;
+  color: white;
+}
+
+.save-btn:hover {
+  transform: translateY(-2px);
+  background: #45a049;
+}
+
+.cancel-btn {
+  background: #999;
+  color: white;
+}
+
+.cancel-btn:hover {
+  transform: translateY(-2px);
+  background: #777;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .reviews-header h1 {
+    font-size: 32px;
+  }
+
+  .my-review-card {
+    padding: 20px;
+  }
+
+  .review-movie-title {
+    font-size: 20px;
+  }
+
+  .review-actions {
+    flex-direction: column;
+  }
+
+  .edit-btn,
+  .delete-btn {
+    width: 100%;
+  }
+}
